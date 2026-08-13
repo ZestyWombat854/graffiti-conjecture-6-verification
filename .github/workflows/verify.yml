@@ -1,0 +1,30 @@
+name: Re-verify the counterexample family
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install pinned dependency
+        run: pip install -r requirements.txt
+      - name: Run the checker (computes alpha, r, rho from definitions)
+        run: python3 code/verify_graffiti6.py
+      - name: Assert verdict and byte-identity with the shipped result
+        run: |
+          python3 - << 'PY'
+          import json
+          d = json.load(open("data/graffiti6/verify_graffiti6_result.json"))
+          s = d["summary"]
+          assert s["VERDICT"] == "CONFIRMED", s
+          assert all(v is True for k, v in s.items() if k != "VERDICT"), s
+          print("summary OK:", s)
+          PY
+          cmp data/graffiti6/verify_graffiti6_result.json results/verify_graffiti6_result.json
+          echo "byte-identical to the shipped (reviewed) result"

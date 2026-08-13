@@ -1,0 +1,853 @@
+{
+ "family": [
+  {
+   "graph": "T_0",
+   "n": 10,
+   "alpha": 5,
+   "radius": 4,
+   "diameter": 7,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 5,
+    "brute": 5
+   },
+   "linear_forest_methods": {
+    "tree_dp": 7,
+    "brute": 7
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 5,
+    "radius": 4,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 0
+  },
+  {
+   "graph": "T_1",
+   "n": 14,
+   "alpha": 7,
+   "radius": 6,
+   "diameter": 11,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 7,
+    "brute": 7
+   },
+   "linear_forest_methods": {
+    "tree_dp": 11,
+    "brute": 11
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 7,
+    "radius": 6,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 1
+  },
+  {
+   "graph": "T_2",
+   "n": 18,
+   "alpha": 9,
+   "radius": 8,
+   "diameter": 15,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 9,
+    "brute": 9
+   },
+   "linear_forest_methods": {
+    "tree_dp": 15,
+    "brute": 15
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 9,
+    "radius": 8,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 2
+  },
+  {
+   "graph": "T_3",
+   "n": 22,
+   "alpha": 11,
+   "radius": 10,
+   "diameter": 19,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 11
+   },
+   "linear_forest_methods": {
+    "tree_dp": 19
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 11,
+    "radius": 10,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 3
+  },
+  {
+   "graph": "T_4",
+   "n": 26,
+   "alpha": 13,
+   "radius": 12,
+   "diameter": 23,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 13
+   },
+   "linear_forest_methods": {
+    "tree_dp": 23
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 13,
+    "radius": 12,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 4
+  },
+  {
+   "graph": "T_5",
+   "n": 30,
+   "alpha": 15,
+   "radius": 14,
+   "diameter": 27,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 15
+   },
+   "linear_forest_methods": {
+    "tree_dp": 27
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 15,
+    "radius": 14,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 5
+  },
+  {
+   "graph": "T_6",
+   "n": 34,
+   "alpha": 17,
+   "radius": 16,
+   "diameter": 31,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 17
+   },
+   "linear_forest_methods": {
+    "tree_dp": 31
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 17,
+    "radius": 16,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 6
+  },
+  {
+   "graph": "T_7",
+   "n": 38,
+   "alpha": 19,
+   "radius": 18,
+   "diameter": 35,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 19
+   },
+   "linear_forest_methods": {
+    "tree_dp": 35
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 19,
+    "radius": 18,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 7
+  },
+  {
+   "graph": "T_8",
+   "n": 42,
+   "alpha": 21,
+   "radius": 20,
+   "diameter": 39,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 21
+   },
+   "linear_forest_methods": {
+    "tree_dp": 39
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 21,
+    "radius": 20,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 8
+  },
+  {
+   "graph": "T_9",
+   "n": 46,
+   "alpha": 23,
+   "radius": 22,
+   "diameter": 43,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 23
+   },
+   "linear_forest_methods": {
+    "tree_dp": 43
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 23,
+    "radius": 22,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 9
+  },
+  {
+   "graph": "T_10",
+   "n": 50,
+   "alpha": 25,
+   "radius": 24,
+   "diameter": 47,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 25
+   },
+   "linear_forest_methods": {
+    "tree_dp": 47
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 25,
+    "radius": 24,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 10
+  },
+  {
+   "graph": "T_11",
+   "n": 54,
+   "alpha": 27,
+   "radius": 26,
+   "diameter": 51,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 27
+   },
+   "linear_forest_methods": {
+    "tree_dp": 51
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 27,
+    "radius": 26,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 11
+  },
+  {
+   "graph": "T_12",
+   "n": 58,
+   "alpha": 29,
+   "radius": 28,
+   "diameter": 55,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 29
+   },
+   "linear_forest_methods": {
+    "tree_dp": 55
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 29,
+    "radius": 28,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 12
+  },
+  {
+   "graph": "T_13",
+   "n": 62,
+   "alpha": 31,
+   "radius": 30,
+   "diameter": 59,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 31
+   },
+   "linear_forest_methods": {
+    "tree_dp": 59
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 31,
+    "radius": 30,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 13
+  },
+  {
+   "graph": "T_14",
+   "n": 66,
+   "alpha": 33,
+   "radius": 32,
+   "diameter": 63,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 33
+   },
+   "linear_forest_methods": {
+    "tree_dp": 63
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 33,
+    "radius": 32,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 14
+  },
+  {
+   "graph": "T_15",
+   "n": 70,
+   "alpha": 35,
+   "radius": 34,
+   "diameter": 67,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 35
+   },
+   "linear_forest_methods": {
+    "tree_dp": 67
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 35,
+    "radius": 34,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 15
+  },
+  {
+   "graph": "T_16",
+   "n": 74,
+   "alpha": 37,
+   "radius": 36,
+   "diameter": 71,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 37
+   },
+   "linear_forest_methods": {
+    "tree_dp": 71
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 37,
+    "radius": 36,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 16
+  },
+  {
+   "graph": "T_17",
+   "n": 78,
+   "alpha": 39,
+   "radius": 38,
+   "diameter": 75,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 39
+   },
+   "linear_forest_methods": {
+    "tree_dp": 75
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 39,
+    "radius": 38,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 17
+  },
+  {
+   "graph": "T_18",
+   "n": 82,
+   "alpha": 41,
+   "radius": 40,
+   "diameter": 79,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 41
+   },
+   "linear_forest_methods": {
+    "tree_dp": 79
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 41,
+    "radius": 40,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 18
+  },
+  {
+   "graph": "T_19",
+   "n": 86,
+   "alpha": 43,
+   "radius": 42,
+   "diameter": 83,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 43
+   },
+   "linear_forest_methods": {
+    "tree_dp": 83
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 43,
+    "radius": 42,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 19
+  },
+  {
+   "graph": "T_20",
+   "n": 90,
+   "alpha": 45,
+   "radius": 44,
+   "diameter": 87,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 45
+   },
+   "linear_forest_methods": {
+    "tree_dp": 87
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 45,
+    "radius": 44,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 20
+  },
+  {
+   "graph": "T_21",
+   "n": 94,
+   "alpha": 47,
+   "radius": 46,
+   "diameter": 91,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 47
+   },
+   "linear_forest_methods": {
+    "tree_dp": 91
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 47,
+    "radius": 46,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 21
+  },
+  {
+   "graph": "T_22",
+   "n": 98,
+   "alpha": 49,
+   "radius": 48,
+   "diameter": 95,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 49
+   },
+   "linear_forest_methods": {
+    "tree_dp": 95
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 49,
+    "radius": 48,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 22
+  },
+  {
+   "graph": "T_23",
+   "n": 102,
+   "alpha": 51,
+   "radius": 50,
+   "diameter": 99,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 51
+   },
+   "linear_forest_methods": {
+    "tree_dp": 99
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 51,
+    "radius": 50,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 23
+  },
+  {
+   "graph": "T_24",
+   "n": 106,
+   "alpha": 53,
+   "radius": 52,
+   "diameter": 103,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 53
+   },
+   "linear_forest_methods": {
+    "tree_dp": 103
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 53,
+    "radius": 52,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 24
+  },
+  {
+   "graph": "T_25",
+   "n": 110,
+   "alpha": 55,
+   "radius": 54,
+   "diameter": 107,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 55
+   },
+   "linear_forest_methods": {
+    "tree_dp": 107
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 55,
+    "radius": 54,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 25
+  },
+  {
+   "graph": "T_26",
+   "n": 114,
+   "alpha": 57,
+   "radius": 56,
+   "diameter": 111,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 57
+   },
+   "linear_forest_methods": {
+    "tree_dp": 111
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 57,
+    "radius": 56,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 26
+  },
+  {
+   "graph": "T_27",
+   "n": 118,
+   "alpha": 59,
+   "radius": 58,
+   "diameter": 115,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 59
+   },
+   "linear_forest_methods": {
+    "tree_dp": 115
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 59,
+    "radius": 58,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 27
+  },
+  {
+   "graph": "T_28",
+   "n": 122,
+   "alpha": 61,
+   "radius": 60,
+   "diameter": 119,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 61
+   },
+   "linear_forest_methods": {
+    "tree_dp": 119
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 61,
+    "radius": 60,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 28
+  },
+  {
+   "graph": "T_29",
+   "n": 126,
+   "alpha": 63,
+   "radius": 62,
+   "diameter": 123,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 63
+   },
+   "linear_forest_methods": {
+    "tree_dp": 123
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 63,
+    "radius": 62,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 29
+  },
+  {
+   "graph": "T_30",
+   "n": 130,
+   "alpha": 65,
+   "radius": 64,
+   "diameter": 127,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 65
+   },
+   "linear_forest_methods": {
+    "tree_dp": 127
+   },
+   "violates_conjecture6": true,
+   "expected": {
+    "alpha": 65,
+    "radius": 64,
+    "rho": 3,
+    "violates_conjecture6": true
+   },
+   "matches_expected": true,
+   "s": 30
+  }
+ ],
+ "calibration": [
+  {
+   "graph": "DW_T_2",
+   "n": 8,
+   "alpha": 5,
+   "radius": 3,
+   "diameter": 5,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 5,
+    "brute": 5
+   },
+   "linear_forest_methods": {
+    "tree_dp": 5,
+    "brute": 5
+   },
+   "violates_conjecture6": false,
+   "published_identity_r+rho-alpha": 1,
+   "identity_holds": true
+  },
+  {
+   "graph": "DW_T_4",
+   "n": 16,
+   "alpha": 9,
+   "radius": 6,
+   "diameter": 11,
+   "rho": 5,
+   "alpha_methods": {
+    "tree_dp": 9,
+    "brute": 9
+   },
+   "linear_forest_methods": {
+    "tree_dp": 11,
+    "brute": 11
+   },
+   "violates_conjecture6": false,
+   "published_identity_r+rho-alpha": 2,
+   "identity_holds": true
+  }
+ ],
+ "controls": [
+  {
+   "graph": "P_10",
+   "n": 10,
+   "alpha": 5,
+   "radius": 5,
+   "diameter": 9,
+   "rho": 1,
+   "alpha_methods": {
+    "tree_dp": 5,
+    "brute": 5
+   },
+   "linear_forest_methods": {
+    "tree_dp": 9,
+    "brute": 9
+   },
+   "violates_conjecture6": false
+  },
+  {
+   "graph": "star_K1_4",
+   "n": 5,
+   "alpha": 4,
+   "radius": 1,
+   "diameter": 2,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 4,
+    "brute": 4
+   },
+   "linear_forest_methods": {
+    "tree_dp": 2,
+    "brute": 2
+   },
+   "violates_conjecture6": false
+  },
+  {
+   "graph": "mutant_T0_y_at_v6",
+   "n": 10,
+   "alpha": 6,
+   "radius": 4,
+   "diameter": 7,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 6,
+    "brute": 6
+   },
+   "linear_forest_methods": {
+    "tree_dp": 7,
+    "brute": 7
+   },
+   "violates_conjecture6": false
+  },
+  {
+   "graph": "mutant_T3_y_at_v12",
+   "n": 22,
+   "alpha": 12,
+   "radius": 10,
+   "diameter": 19,
+   "rho": 3,
+   "alpha_methods": {
+    "tree_dp": 12
+   },
+   "linear_forest_methods": {
+    "tree_dp": 19
+   },
+   "violates_conjecture6": false
+  }
+ ],
+ "symbolic": {
+  "matching_is_perfect": true,
+  "d(x,vN)=2s+6<=4s+7": true,
+  "ceil(diam/2)=2s+4": true,
+  "1<ln3_exact": true,
+  "violation_gap_ln3_minus_1": 0.09861228866810968
+ },
+ "figure1_identity": true,
+ "comparator_test": {
+  "violates(5,4,3)": true,
+  "violates(6,4,3)": false,
+  "violates(5,4,2)": false
+ },
+ "summary": {
+  "family_all_match_and_violate(s=0..30)": true,
+  "figure1_is_T0": true,
+  "delavina_waller_calibration": true,
+  "negative_controls_clean": true,
+  "comparator_mutation_test": true,
+  "symbolic_general_s": true,
+  "VERDICT": "CONFIRMED"
+ }
+}
